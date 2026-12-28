@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback: Infinity Clockwork</title>
+<link rel="icon" href="icon.png">
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #0a0a0b; color: #ece5d3; font: 18px/1.6 Charter, "Iowan Old Style", Georgia, serif; }
+.page { max-width: 40rem; margin: 0 auto; padding: 48px 24px 64px; }
+header { text-align: center; }
+header img { width: 88px; height: 88px; border-radius: 20px; }
+header p { margin: 12px 0 0; color: #e0b45f; letter-spacing: .14em; text-transform: uppercase; font-size: 15px; }
+h1 { margin: 28px 0 32px; padding-top: 28px; border-top: 1px solid #6d5427; color: #f2cf85; font-size: 30px; line-height: 1.25; font-weight: 600; text-align: center; text-wrap: balance; }
+p { margin: 0 0 1.1em; }
+strong { color: #f2cf85; font-weight: 600; }
+em { color: #b9ae96; }
+a { color: #f2cf85; text-underline-offset: 3px; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid #f2cf85; outline-offset: 3px; }
+footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #6d5427; text-align: center; font-size: 16px; color: #b9ae96; }
+h2 { margin: 56px 0 18px; padding-top: 28px; border-top: 1px solid #6d5427; color: #f2cf85; font-size: 25px; line-height: 1.25; font-weight: 600; scroll-margin-top: 8px; }
+ul, ol { margin: 0 0 1.3em; padding-left: 1.4em; }
+li { margin-bottom: .55em; padding-left: .2em; }
+li::marker { color: #e0b45f; }
+.parts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 28px 0 0; padding: 0; list-style: none; }
+.parts li { margin: 0; padding: 0; }
+.parts a { display: block; padding: 8px 14px; border: 1px solid #6d5427; border-radius: 8px; text-decoration: none; font-size: 16px; }
+.pictures { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 12px; margin: 0 0 1.6em; }
+.pictures.of1 { grid-template-columns: 1fr; max-width: 320px; margin-inline: auto; }
+.pictures.of3 { grid-template-columns: 1fr 1fr 1fr; }
+@media (max-width: 560px) { .pictures.of2, .pictures.of3, .pictures.of4 { grid-template-columns: 1fr; } }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 10px; }
+figcaption { margin-top: 8px; font-size: 14.5px; line-height: 1.4; color: #b9ae96; }
+footer a { display: inline-block; padding: 10px 12px; }
+</style>
+</head>
+<body>
+<div class="page">
+<header><img src="icon.png" alt=""><p>Infinity Clockwork</p></header>
+<main>
+<h1>Feedback</h1>
+<style>
+form { margin-top: 32px; }
+form h2 { margin-top: 40px; }
+fieldset { margin: 0 0 20px; padding: 0; border: 0; min-width: 0; }
+legend, .name { display: block; margin: 0 0 8px; padding: 0; color: #f2cf85; font-weight: 600; }
+.card { margin: 0 0 16px; padding: 20px 18px 4px; border: 1px solid #6d5427; border-radius: 12px; background: #121213; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.choices.five { display: grid; grid-template-columns: repeat(5, 1fr); }
+.choices label { position: relative; display: block; cursor: pointer; }
+.choices input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.choices span { display: block; min-width: 48px; padding: 9px 16px; border: 1px solid #6d5427; border-radius: 8px; text-align: center; }
+.choices.five span { padding-inline: 0; min-width: 0; }
+.choices input:checked + span { background: #e0b45f; border-color: #e0b45f; color: #17120a; font-weight: 600; }
+.choices input:focus-visible + span { outline: 2px solid #f2cf85; outline-offset: 3px; }
+.ends { display: flex; justify-content: space-between; margin-top: 6px; font-size: 15px; color: #b9ae96; }
+select, textarea, input[type=text] { width: 100%; padding: 11px 12px; border: 1px solid #6d5427; border-radius: 8px; background: #0a0a0b; color: #ece5d3; font: inherit; font-weight: 400; }
+textarea { display: block; min-height: 5.2em; resize: vertical; }
+select:focus-visible, textarea:focus-visible, input[type=text]:focus-visible, form button:focus-visible { outline: 2px solid #f2cf85; outline-offset: 2px; }
+form button { width: 100%; padding: 13px 18px; border: 1px solid #6d5427; border-radius: 10px; background: #17130c; color: #f2cf85; font: inherit; font-weight: 600; cursor: pointer; }
+form button.main { background: #e0b45f; border-color: #e0b45f; color: #17120a; }
+form button.small { width: auto; margin: 0 0 16px; padding: 8px 14px; font-weight: 400; font-size: 16px; }
+.send { display: grid; gap: 12px; margin: 32px 0 14px; }
+#said { min-height: 1.6em; color: #f2cf85; text-align: center; }
+.optional { color: #b9ae96; font-weight: 400; }
+</style>
+<p>Thank you for testing! Fill in what you like: every question can be left out. One button then writes it all into an email, which you can read before you send it.</p>
+<noscript><p><strong>This form needs JavaScript.</strong> You can write to us instead: <a href="mailto:infclockworks@gmail.com">infclockworks@gmail.com</a></p></noscript>
+<form id="form" hidden>
+<h2 id="spheres-title">The spheres you played</h2>
+<div id="spheres"></div>
+<button type="button" id="more">Add another sphere</button>
+<h2>The game as a whole</h2>
+<fieldset><legend>After the tutorial, did you know what to do?</legend><div class="choices" data-pick="tutorial" data-of="Yes,Partly,No"></div></fieldset>
+<fieldset><legend>Were the five signs under the sphere clear to you?</legend><div class="choices" data-pick="signs" data-of="Yes,Partly,No"></div></fieldset>
+<fieldset><legend>Which kind of lock did you like most?</legend><div class="choices" data-pick="most" data-of="Vault,Slides,Gears,Echo,Steam"></div></fieldset>
+<fieldset><legend>And which least?</legend><div class="choices" data-pick="least" data-of="Vault,Slides,Gears,Echo,Steam"></div></fieldset>
+<fieldset><label class="name" for="wrong">Did anything look wrong, stutter or crash?</label><textarea id="wrong" name="wrong" maxlength="600"></textarea></fieldset>
+<fieldset><label class="name" for="else">Anything else?</label><textarea id="else" name="else" maxlength="600"></textarea></fieldset>
+<fieldset><label class="name" for="device">Which iPhone or iPad do you have?</label><input type="text" id="device" name="device" maxlength="60" autocomplete="off"></fieldset>
+<div class="send"><button type="submit" class="main">Write the email</button><button type="button" id="copy">Copy the text instead</button></div>
+<p id="said" role="status"></p>
+<p>The email opens in your own mail app, addressed to infclockworks@gmail.com. This page sends nothing itself. What you enter stays in this tab until you close it. If you send the email, we see your address; the <a href="privacy.html">privacy page</a> says what we do with it. You can also paste the copied text into the feedback of the TestFlight app.</p>
+</form>
+<template id="card"><div class="card" role="group">
+<fieldset><label class="name">Sphere <select name="number"><option value="">Choose its number</option></select></label></fieldset>
+<fieldset><legend>How hard was it?</legend><div class="choices five" data-pick="hard" data-of="1,2,3,4,5"></div><div class="ends"><span>very easy</span><span>very hard</span></div></fieldset>
+<fieldset><legend>What was it like?</legend><div class="choices" data-tick="stuck:I got stuck,boring:It was boring,fun:It was fun"></div></fieldset>
+<fieldset><label class="name">Where, or why? <textarea name="note" maxlength="300"></textarea></label></fieldset>
+<button type="button" class="small">Remove this sphere</button>
+</div></template>
+<script>
+(() => {
+  const to = "infclockworks@gmail.com", form = document.getElementById("form"), spheres = document.getElementById("spheres"), said = document.getElementById("said"), keep = "feedback";
+  let made = 0;
+  const choice = (type, name, value, words) => {
+    const label = document.createElement("label"), input = document.createElement("input"), span = document.createElement("span");
+    Object.assign(input, { type, name, value }); span.textContent = words; label.append(input, span); return label;
+  };
+  // the choices, with names of their own for each sphere
+  const fill = (root, n) => {
+    for (const d of root.querySelectorAll("[data-pick]")) d.append(...d.dataset.of.split(",").map(v => choice("radio", d.dataset.pick + n, v, v)));
+    for (const d of root.querySelectorAll("[data-tick]")) d.append(...d.dataset.tick.split(",").map(t => { const [v, w] = t.split(":"); return choice("checkbox", v + n, v, w); }));
+  };
+  const picked = (root, what) => root.querySelector(`[data-pick="${what}"] input:checked`)?.value ?? "";
+  const count = () => { const all = [...spheres.children]; all.forEach((c, i) => { c.setAttribute("aria-label", `Sphere ${i + 1} of ${all.length} in this form`); c.querySelector("button").hidden = all.length < 2; }); };
+  const add = was => {
+    const card = document.getElementById("card").content.firstElementChild.cloneNode(true), select = card.querySelector("select");
+    for (let i = 1; i <= 60; i++) select.add(new Option(i, i));
+    fill(card, "-" + ++made);
+    if (was) {
+      select.value = was.number; card.querySelector("textarea").value = was.note;
+      for (const i of card.querySelectorAll("input")) i.checked = i.type === "radio" ? i.value === was.hard : was.ticks.includes(i.value);
+    }
+    card.querySelector("button").onclick = () => { card.remove(); count(); store(); document.getElementById("more").focus(); };
+    spheres.append(card); count(); return card;
+  };
+  const read = () => ({
+    spheres: [...spheres.children].map(c => ({ number: c.querySelector("select").value, hard: picked(c, "hard"), ticks: [...c.querySelectorAll("[data-tick] input:checked")].map(i => i.value), note: c.querySelector("textarea").value.trim() })),
+    tutorial: picked(form, "tutorial"), signs: picked(form, "signs"), most: picked(form, "most"), least: picked(form, "least"),
+    wrong: form.elements.wrong.value.trim(), else: form.elements.else.value.trim(), device: form.elements.device.value.trim()
+  });
+  const store = () => { try { sessionStorage.setItem(keep, JSON.stringify(read())); } catch {} };
+  const isEmpty = s => !s.hard && !s.ticks.length && !s.note;
+  const flat = t => t.replace(/\s*\n\s*/g, " / ");
+  // always the same layout, one sphere a line, so that the answers can be put into a table
+  const text = all => {
+    const lines = all.spheres.filter(s => s.number).map(s => [`Sphere ${s.number}`, `hard: ${s.hard || "-"}`, ...["stuck", "boring", "fun"].map(t => `${t}: ${s.ticks.includes(t) ? "yes" : "-"}`), `note: ${flat(s.note) || "-"}`].join(" | "));
+    const rest = [["Tutorial clear", all.tutorial], ["Signs clear", all.signs], ["Liked most", all.most], ["Liked least", all.least], ["Went wrong", flat(all.wrong)], ["Anything else", flat(all.else)], ["Device", all.device]].filter(r => r[1]).map(r => r.join(": "));
+    return [lines.join("\n"), rest.join("\n")].filter(Boolean).join("\n\n");
+  };
+  // the text, or nothing, with a word on what is missing
+  const finished = () => {
+    const all = read(), lost = all.spheres.findIndex(s => !s.number && !isEmpty(s));
+    if (lost >= 0) { said.textContent = "Please choose the number of this sphere first."; spheres.children[lost].querySelector("select").focus(); return; }
+    const words = text(all);
+    if (!words) said.textContent = "There is nothing filled in yet.";
+    return words;
+  };
+  form.onsubmit = e => {
+    e.preventDefault();
+    const words = finished(); if (!words) return;
+    said.textContent = "Your mail app should open now. If it does not, copy the text instead.";
+    location.href = `mailto:${to}?subject=${encodeURIComponent("Infinity Clockwork: feedback")}&body=${encodeURIComponent(words.replace(/\n/g, "\r\n"))}`;
+  };
+  document.getElementById("copy").onclick = async () => {
+    const words = finished(); if (!words) return;
+    try { await navigator.clipboard.writeText(words); said.textContent = "Copied. You can paste it into an email or into TestFlight."; }
+    catch { said.textContent = "Copying did not work here. Please use the email button."; }
+  };
+  document.getElementById("more").onclick = () => { add().querySelector("select").focus(); store(); };
+  form.addEventListener("input", () => { said.textContent = ""; store(); });
+  fill(form, "");
+  let was; try { was = JSON.parse(sessionStorage.getItem(keep)); } catch {}
+  if (was) {
+    was.spheres.forEach(add);
+    for (const k of ["tutorial", "signs", "most", "least"]) for (const i of form.querySelectorAll(`[data-pick="${k}"] input`)) i.checked = i.value === was[k];
+    for (const k of ["wrong", "else", "device"]) form.elements[k].value = was[k];
+  }
+  if (!spheres.children.length) add();
+  form.hidden = false;
+})();
+</script>
+</main>
+<footer><a href="guide.html">Game guide</a> <a href="index.html">Support</a> <a href="privacy.html">Privacy</a><br>© 2026 Yasuo Yamamoto</footer>
+</div>
+</body>
+</html>
